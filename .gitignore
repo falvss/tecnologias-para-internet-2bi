@@ -1,0 +1,6 @@
+**/app/config.php
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

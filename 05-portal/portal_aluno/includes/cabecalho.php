@@ -1,0 +1,3 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal do Aluno</title><style>body{max-width:40rem;margin:3rem auto;padding:0 1rem;font:17px/1.5 system-ui;color:#193640}nav{display:flex;gap:1rem;flex-wrap:wrap}a{color:#075c70}label,input{display:block}input,button{font:inherit;padding:.5rem;margin:.3rem 0 1rem}p[role=status]{background:#edf6f4;padding:1rem}</style>
+<nav><a href="index.php">Início</a><a href="cadastro.php">Cadastro</a><a href="resultado.php">Consultar cadastro</a><a href="logout.php">Encerrar sessão</a></nav><main>
